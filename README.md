@@ -44,3 +44,4 @@ Portrait illustration: Dreamstime, image 269966302 (cropped to 640×640 for the 
 
 - Email: [beatrice@dacanay.org](mailto:beatrice@dacanay.org)
 - LinkedIn: [linkedin.com/in/beatrice-dacanay](https://www.linkedin.com/in/beatrice-dacanay)
+- Devpost: [devpost.com/brdacanay/challenges](https://devpost.com/brdacanay/challenges)
