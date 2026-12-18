@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beatrice Dacanay — Medical Technology, Data &amp; Web</title>
+  <meta name="description" content="Medical Technology student at the University of Santo Tomas and Wake Technical Community College. Projects in data analytics and web development, plus leadership experience.">
+  <meta name="theme-color" content="#FAF8F5" id="theme-color">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Beatrice Dacanay — Medical Technology, Data &amp; Web">
+  <meta property="og:description" content="Projects and leadership experience from Beatrice Dacanay, a Medical Technology student focused on data analytics and web development.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var stored = localStorage.getItem('theme');
+        if (stored === 'dark' || stored === 'light') theme = stored;
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shared icons -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M6 18 18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4v16m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 2c.6 6.2 3.8 9.4 10 10-6.2.6-9.4 3.8-10 10-.6-6.2-3.8-9.4-10-10 6.2-.6 9.4-3.8 10-10Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-pulse" viewBox="0 0 24 24">
+        <path d="M2.5 12h4l2.2-5.2 3.6 10.4 2.4-5.2h6.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M4 4v16h16M7.5 15.5l3.5-4 3 2.5 4.5-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="18.5" cy="8" r="1.4" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="m3 12 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.56-2.3 3.2V21H9V9Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 64 64">
+        <path d="M25 17 C 24 11 21 8 17 8" fill="none" stroke="#D9584A" stroke-width="4.8" stroke-linecap="round"/>
+        <path d="M38 17 C 36 9 40 3 46 4 C 51 5 54 9 54 14" fill="none" stroke="#D9584A" stroke-width="5.6" stroke-linecap="round"/>
+        <path d="M38 17 C 36 9 40 3 46 4 C 51 5 54 9 54 14" fill="none" stroke="#F58B77" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+        <path d="M32 19 C 27 10 12 10 10 23 C 8 36 18 50 32 57 C 46 50 56 36 54 23 C 52 10 37 10 32 19 Z" fill="#E8604C"/>
+        <path d="M32 57 C 46 50 56 36 54 23 C 53 16 49 12 44 11 C 50 17 50 29 45 39 C 41 48 36 53 32 57 Z" fill="#C94838" opacity=".5"/>
+        <path d="M16 24 C 16 19 19 16 23 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity=".6"/>
+        <circle cx="25" cy="33" r="2.6" fill="#1F2433"/>
+        <circle cx="39" cy="33" r="2.6" fill="#1F2433"/>
+        <circle cx="25.9" cy="32" r=".85" fill="#FFFFFF"/>
+        <circle cx="39.9" cy="32" r=".85" fill="#FFFFFF"/>
+        <ellipse cx="18.8" cy="39" rx="3.3" ry="2" fill="#F9A8A0" opacity=".9"/>
+        <ellipse cx="45.2" cy="39" rx="3.3" ry="2" fill="#F9A8A0" opacity=".9"/>
+        <path d="M28.6 39.2 Q32 42.8 35.4 39.2" fill="none" stroke="#1F2433" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Beatrice Dacanay — back to top">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-heart"/></svg></span>
+        <span class="brand-name">Beatrice Dacanay</span>
+      </a>
+
+      <div class="nav-cluster">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="#about" data-nav="about">About</a>
+          <a class="nav-link" href="#projects" data-nav="projects">Technical Projects</a>
+          <a class="nav-link" href="#leadership" data-nav="leadership">Leadership &amp; Education</a>
+          <a class="nav-link" href="#skills" data-nav="skills">Skills</a>
+          <a class="nav-link" href="#contact" data-nav="contact">Contact</a>
+        </nav>
+
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="status-pill reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+          Medical Technology <span aria-hidden="true">•</span> Data Analytics <span aria-hidden="true">•</span> Web Development
+        </p>
+
+        <h1 id="hero-title" class="reveal" data-delay="70">
+          Clinical science, data, and <em>useful technology.</em>
+        </h1>
+
+        <p class="hero-lead reveal" data-delay="140">
+          I'm Beatrice Dacanay, a Medical Technology student at the University of Santo Tomas, where I earned a 4.6/5.0 GPA and Dean's Lister honors. I'm now finishing an Associate of Science and Arts at Wake Technical Community College. My work so far includes a data project for the Carolina Data Challenge, a product concept for HackNC, and front-end coursework through CodePath.
+        </p>
+
+        <div class="hero-actions reveal" data-delay="210">
+          <a href="#projects" class="btn btn-primary">
+            View technical projects
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+          </a>
+          <a href="#leadership" class="btn btn-outline">
+            Leadership &amp; credentials
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-meta reveal" data-delay="280">
+          <span class="status-inline"><span class="status-dot" aria-hidden="true"></span>Open to internships &amp; collaborations</span>
+          <span class="hero-location">Raleigh, NC · Class of 2027</span>
+        </div>
+      </div>
+
+      <aside class="hero-panel reveal" data-delay="160" aria-label="Profile at a glance">
+        <div class="panel-top">
+          <span>Profile / 2027</span>
+          <span class="panel-status"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+
+        <div class="panel-profile">
+          <img class="panel-avatar" src="headshot.jpg" alt="Beatrice Dacanay" width="84" height="84">
+          <div class="panel-identity">
+            <p class="panel-name">Beatrice Dacanay</p>
+            <p class="panel-role">Medical Technology student</p>
+          </div>
+        </div>
+
+        <p class="panel-quote">“I like problems where clinical knowledge, data, and design all matter.”</p>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Focus</dt>
+            <dd>Healthcare data &amp; web tools</dd>
+          </div>
+          <div>
+            <dt>Foundation</dt>
+            <dd>Medical Technology · 4.6/5.0 GPA</dd>
+          </div>
+          <div>
+            <dt>Currently</dt>
+            <dd>A.S. at Wake Technical CC</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <p class="eyebrow"><span class="eyebrow-num">01</span><span class="eyebrow-line" aria-hidden="true"></span>About</p>
+          <h2 id="about-title">A clinical background, <em>with a technical focus.</em></h2>
+        </div>
+        <p class="section-intro">My coursework is in medical technology, and I've been adding data analytics and web development through projects and hackathons. I want to work on problems that sit between clinical evidence, product decisions, and the software people use.</p>
+      </header>
+
+      <div class="pillar-grid">
+        <article class="pillar reveal">
+          <div class="pillar-top">
+            <span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-pulse"/></svg></span>
+            <span class="pillar-num" aria-hidden="true">01</span>
+          </div>
+          <h3>Medical Technology &amp; Clinical Science</h3>
+          <p>My medical technology coursework covers biostatistics, epidemiology, analytical chemistry, and lab science, with a focus on how care is delivered and measured.</p>
+          <ul class="tag-list" aria-label="Capabilities">
+            <li>Biostatistics</li>
+            <li>Epidemiology</li>
+            <li>Lab science</li>
+          </ul>
+        </article>
+
+        <article class="pillar reveal" data-delay="90">
+          <div class="pillar-top">
+            <span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"/></svg></span>
+            <span class="pillar-num" aria-hidden="true">02</span>
+          </div>
+          <h3>Data Analytics &amp; Storytelling</h3>
+          <p>At the Carolina Data Challenge, I worked with education datasets and turned the findings into a presentation on school performance and student stress.</p>
+          <ul class="tag-list" aria-label="Capabilities">
+            <li>Data analysis</li>
+            <li>Visualization</li>
+            <li>Storytelling</li>
+          </ul>
+        </article>
+
+        <article class="pillar reveal" data-delay="180">
+          <div class="pillar-top">
+            <span class="pillar-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span>
+            <span class="pillar-num" aria-hidden="true">03</span>
+          </div>
+          <h3>Web Development &amp; Product</h3>
+          <p>At HackNC I worked on product demos, and I'm currently taking CodePath WEB101. I'm learning to build responsive, accessible interfaces that make complex information easier to use.</p>
+          <ul class="tag-list" aria-label="Capabilities">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>UX research</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical projects -->
+    <section class="section section-projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="eyebrow"><span class="eyebrow-num">02</span><span class="eyebrow-line" aria-hidden="true"></span>Technical projects</p>
+            <h2 id="projects-title">Selected <em>projects.</em></h2>
+          </div>
+          <p class="section-intro">Three projects from coursework and hackathons in data science, product design, and front-end development.</p>
+        </header>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <ul class="tag-list" aria-label="Project context">
+                <li>Carolina Data Challenge 2026</li>
+                <li>Data Science Hackathon</li>
+              </ul>
+            </div>
+            <h3>Beating the Odds: Why Some High-Stress Schools Outperform</h3>
+            <p class="project-summary">Analyzed educational performance datasets to uncover why high-stress schools outperform expectations. Designed data storytelling presentation materials and communicated real-world social impact insights.</p>
+            <div class="project-foot">
+              <p class="project-focus">Data analysis · Data storytelling</p>
+              <a class="card-link" href="#contact" aria-label="Ask about the Carolina Data Challenge project">
+                Ask about this project
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="90">
+            <div class="project-top">
+              <ul class="tag-list" aria-label="Project context">
+                <li>HackNC 2026</li>
+                <li>Product &amp; UX Demo</li>
+              </ul>
+            </div>
+            <h3>Rooted — Environmental Community Platform</h3>
+            <p class="project-summary">Researched and designed features for a mobile-first sustainability platform connecting users with local environmental events. Showcased event discovery, registration, and community impact workflows, and produced/edited the end-to-end product walkthrough demo video.</p>
+            <div class="project-foot">
+              <p class="project-focus">UX research · Product demo · Video</p>
+              <a class="card-link" href="#contact" aria-label="Ask about the Rooted project">
+                Ask about this project
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="180">
+            <div class="project-top">
+              <ul class="tag-list" aria-label="Project context">
+                <li>CodePath WEB101</li>
+                <li>HTML, CSS &amp; JavaScript</li>
+              </ul>
+            </div>
+            <h3>Interactive Event Website</h3>
+            <p class="project-summary">Building a responsive event website from scratch in Visual Studio Code, applying core front-end architecture, interactive DOM manipulation, and accessible UI styling.</p>
+            <div class="project-foot">
+              <p class="project-focus">Front-end · Accessibility · In progress</p>
+              <a class="card-link" href="#contact" aria-label="Ask about the CodePath event website">
+                Ask about this project
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote">Demo links and presentation materials are available on request.</p>
+      </div>
+    </section>
+
+    <!-- Leadership & education -->
+    <section class="section container" id="leadership" aria-labelledby="leadership-title">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <p class="eyebrow"><span class="eyebrow-num">03</span><span class="eyebrow-line" aria-hidden="true"></span>Leadership &amp; education</p>
+          <h2 id="leadership-title">Education and <em>leadership.</em></h2>
+        </div>
+        <p class="section-intro">My coursework and student leadership experience at Wake Technical Community College and the University of Santo Tomas.</p>
+      </header>
+
+      <div class="subsection reveal">
+        <div class="subsection-head">
+          <h3 class="subsection-title">Education</h3>
+          <p class="subsection-note">Raleigh, NC · Manila, Philippines</p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-badge">In progress</span>
+              <span class="edu-date">Expected July 2027</span>
+            </div>
+            <h4>Wake Technical Community College</h4>
+            <p class="edu-location">Raleigh, NC</p>
+            <p class="edu-degree">Associate of Science and Arts</p>
+            <div class="edu-coursework">
+              <p class="edu-label">Relevant coursework</p>
+              <ul class="tag-list" aria-label="Wake Tech coursework">
+                <li>Computing Fundamentals I</li>
+                <li>Precalculus Trigonometry</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-badge edu-badge-honors">Dean's Lister</span>
+              <span class="edu-date">2025 – 2026</span>
+            </div>
+            <h4>University of Santo Tomas</h4>
+            <p class="edu-location">Manila, Philippines</p>
+            <p class="edu-degree">Bachelor's in Medical Technology</p>
+            <p class="edu-honors">4.6 / 5.0 GPA</p>
+            <div class="edu-coursework">
+              <p class="edu-label">Relevant coursework</p>
+              <ul class="tag-list" aria-label="UST coursework">
+                <li>Introduction to Data Science and Analytics</li>
+                <li>Biostatistics and Epidemiology</li>
+                <li>Analytical Chemistry</li>
+                <li>Mathematics in the Modern World</li>
+                <li>Purposive Communication</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="subsection reveal" data-delay="80">
+        <div class="subsection-head">
+          <h3 class="subsection-title">Organizational leadership</h3>
+          <p class="subsection-note">University of Santo Tomas</p>
+        </div>
+
+        <ol class="leadership-list">
+          <li class="leadership-item">
+            <div class="leadership-main">
+              <h4>Office of International Relations and Programs</h4>
+              <p class="leadership-org">University of Santo Tomas</p>
+            </div>
+            <div class="leadership-meta">
+              <span class="leadership-role">Student Teaching Assistant</span>
+              <span class="leadership-date">2026</span>
+            </div>
+          </li>
+
+          <li class="leadership-item">
+            <div class="leadership-main">
+              <h4>Filipino Martial Arts Organization</h4>
+              <p class="leadership-org">University of Santo Tomas</p>
+            </div>
+            <div class="leadership-meta">
+              <span class="leadership-role">Treasurer</span>
+              <span class="leadership-date">2025 – 2026</span>
+            </div>
+          </li>
+
+          <li class="leadership-item">
+            <div class="leadership-main">
+              <h4>Scarlet Pharmacy</h4>
+              <p class="leadership-org">University of Santo Tomas</p>
+            </div>
+            <div class="leadership-meta">
+              <span class="leadership-role">Executive Director of the President</span>
+              <span class="leadership-date">2025 – 2026</span>
+            </div>
+          </li>
+
+          <li class="leadership-item">
+            <div class="leadership-main">
+              <h4>Medical Technology Society</h4>
+              <p class="leadership-org">University of Santo Tomas</p>
+            </div>
+            <div class="leadership-meta">
+              <span class="leadership-role">Associate</span>
+              <span class="leadership-date">2025 – 2026</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="eyebrow"><span class="eyebrow-num">04</span><span class="eyebrow-line" aria-hidden="true"></span>Skills</p>
+            <h2 id="skills-title">Skills and <em>coursework.</em></h2>
+          </div>
+          <p class="section-intro">What I've learned through medical technology coursework, hackathons, and web projects.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <p class="skill-index">01</p>
+            <h3>Data &amp; Analytics</h3>
+            <ul class="tag-list" aria-label="Data and analytics skills">
+              <li>Data science fundamentals</li>
+              <li>Biostatistics &amp; epidemiology</li>
+              <li>Dataset analysis</li>
+              <li>Data storytelling</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal" data-delay="70">
+            <p class="skill-index">02</p>
+            <h3>Web Development</h3>
+            <ul class="tag-list" aria-label="Web development skills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Responsive design</li>
+              <li>DOM manipulation</li>
+              <li>Visual Studio Code</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal" data-delay="140">
+            <p class="skill-index">03</p>
+            <h3>Product &amp; Communication</h3>
+            <ul class="tag-list" aria-label="Product and communication skills">
+              <li>UX research</li>
+              <li>Product demos</li>
+              <li>Video editing</li>
+              <li>Presentation design</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal" data-delay="210">
+            <p class="skill-index">04</p>
+            <h3>Science &amp; Foundations</h3>
+            <ul class="tag-list" aria-label="Science and foundation skills">
+              <li>Medical technology</li>
+              <li>Analytical chemistry</li>
+              <li>Computing fundamentals</li>
+              <li>Precalculus &amp; trigonometry</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="skills-note"><span class="status-dot" aria-hidden="true"></span>Currently taking CodePath WEB101: front-end architecture and accessible UI.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section container" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-inverse"><span class="eyebrow-num">05</span><span class="eyebrow-line" aria-hidden="true"></span>Contact</p>
+          <h2 id="contact-title">Get in <em>touch.</em></h2>
+          <p class="contact-lead">I'm open to internships and collaborations in healthcare, data analytics, and web development. Email is the best way to reach me.</p>
+
+          <div class="contact-actions">
+            <a class="contact-email" href="mailto:beatrice@dacanay.org">beatrice@dacanay.org</a>
+            <button class="copy-btn" type="button" data-copy="beatrice@dacanay.org">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+              <span class="copy-label">Copy email</span>
+            </button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="contact-side">
+          <p class="contact-label">Start a conversation</p>
+          <a class="social-link" href="https://www.linkedin.com/in/beatrice-dacanay" target="_blank" rel="noopener noreferrer">
+            <span class="social-name"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></span>
+            <svg class="icon social-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <p class="contact-note"><span class="status-dot status-dot-inverse" aria-hidden="true"></span>Based in Raleigh, NC · Open to remote</p>
+        </div>
+
+        <span class="contact-ornament" aria-hidden="true"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Beatrice Dacanay — back to top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-heart"/></svg></span>
+          <span class="brand-name">Beatrice Dacanay</span>
+        </a>
+        <p>Medical Technology · Data Analytics · Web Development</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#leadership">Leadership &amp; Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-note">© <span id="year">2026</span> Beatrice Dacanay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
