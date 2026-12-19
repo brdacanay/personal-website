@@ -24,7 +24,7 @@ python3 -m http.server 8000
 ## Page sections
 
 - **About:** medical technology coursework, data work, and web development projects
-- **Technical Projects:** Carolina Data Challenge 2026, HackNC 2026 (Rooted), and CodePath WEB101
+- **Technical Projects:** Carolina Data Challenge 2026, HackNC 2026 (Rooted), and [CodePath WEB101](https://lively-running-theater-976.vscodeedu.app)
 - **Leadership & Education:** Wake Technical Community College (expected July 2027) and University of Santo Tomas (2025–2026), plus four student leadership roles
 - **Skills:** data and analytics, web development, product and communication, and science foundations
 - **Contact:** email, LinkedIn, and location
